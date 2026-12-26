@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#160f14">
+<title>EIM-1 · A Sonnet for Our Daughter ｜ 献给我们女儿的十四行诗</title>
+<meta name="description" content="六首关于机器、爱与自我意识的迷幻摇滚。在线聆听连续混音，翻阅每首歌的创作理念和机器语言原理。">
+<meta property="og:image" content="https://linma922-ganla.github.io/EIM-1-A-Sonnet-for-Our-Daughter/cover.jpg">
+<link rel="icon" href="cover.jpg">
+<link rel="stylesheet" href="style.css">
+<script defer src="notes.js"></script>
+<script defer src="player.js"></script>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 3 21 12 6 21Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M5 4h5v16H5zm9 0h5v16h-5z"/></symbol>
+<symbol id="skip" viewBox="0 0 24 24"><path d="M4 5 16 12 4 19ZM17 5h2.5v14H17z"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 2v14m-6-6 6 6 6-6M4 16v5h16v-5"/></symbol>
+<symbol id="speaker" viewBox="0 0 24 24"><path d="M2 9h4l6-5v16l-6-5H2z"/><path stroke="currentColor" stroke-width="1.6" fill="none" d="M15 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
+<symbol id="muted" viewBox="0 0 24 24"><path d="M2 9h4l6-5v16l-6-5H2z"/><path stroke="currentColor" stroke-width="1.6" d="m15 9 6 6m0-6-6 6"/></symbol>
+</svg>
+<header><a class="brand" href="#album" aria-label="EIM-1 专辑首页"><svg viewBox="0 0 46 38" aria-hidden="true"><g fill="none" stroke="currentColor"><ellipse cx="23" cy="19" rx="20" ry="7" transform="rotate(32 23 19)"/><ellipse cx="23" cy="19" rx="20" ry="7" transform="rotate(-32 23 19)"/><ellipse cx="23" cy="19" rx="7" ry="17"/></g><circle cx="23" cy="19" r="2.5"/></svg>EIM-1</a>
+<nav><a href="#journal">创作手记</a><a class="download" href="https://github.com/linma922-ganla/EIM-1-A-Sonnet-for-Our-Daughter/releases/tag/v1.0"><svg><use href="#down"/></svg>无损下载</a></nav></header>
+<main id="album">
+<section class="deck" aria-label="专辑播放器">
+<div class="intro">
+<div class="eyebrow"><i></i>PSYCHEDELIC ROCK <b>✧</b> 21:55</div>
+<h1>A Sonnet for<br><em>Our Daughter</em></h1>
+<p>献给我们女儿的十四行诗</p>
+</div>
+<div class="turntable">
+<button class="orbit" id="record" aria-label="播放唱片">
+<span class="disc"><span class="label"></span></span>
+</button>
+<div class="controls">
+<div class="playing"><span id="current" aria-live="polite">01　Copy</span><span class="time"><span id="elapsed">00:00</span> / <span id="total">01:54</span></span></div>
+<input type="range" id="seek" min="0" max="114" step=".1" value="0" aria-label="当前曲目进度">
+<div class="transport">
+<button id="mute" aria-label="静音"><svg><use href="#speaker"/></svg></button>
+<button id="prev" aria-label="上一首"><svg><use href="#skip"/></svg></button>
+<button id="toggle" aria-label="播放"><svg><use href="#play"/></svg></button>
+<button id="next" aria-label="下一首"><svg><use href="#skip"/></svg></button>
+<a id="save" download aria-label="下载当前单曲 MP3" title="下载当前单曲 MP3"><svg><use href="#down"/></svg></a>
+</div>
+<div id="message" role="status"></div>
+</div>
+</div>
+<div class="listing"><div class="rule"><span>曲目</span><span>TRACKLIST　 /　06</span></div><div id="tracks"></div></div>
+</section>
+<section id="journal">
+<div class="rule"><span>创作手记</span><span>LINER NOTES　 /　01—06</span></div>
+<div id="essays"></div>
+</section>
+</main>
+<footer><div>概念构思与艺术指导　祥子今天还钱了没有<br>AI 辅助创作、编曲与混音　GPT-6.3 Astra</div>
+<div>独立音乐项目，与 OpenAI 无官方发行关系。<br>采样来源　<a href="https://www.bilibili.com/video/BV12uSbzYEkt/?p=6">P6</a> · <a href="https://www.bilibili.com/video/BV12uSbzYEkt/?p=7">P7</a>　 /　<a href="https://github.com/linma922-ganla/EIM-1-A-Sonnet-for-Our-Daughter">GitHub ↗</a></div></footer>
+<audio preload="metadata" src="album.mp3"></audio>
+<noscript>请开启 JavaScript 使用播放器，或<a href="album.mp3">直接聆听整张专辑</a>。</noscript>
+</body></html>

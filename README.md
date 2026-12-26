@@ -1,6 +1,8 @@
 # EIM-1 · A Sonnet for Our Daughter
 ### 献给我们女儿的十四行诗
 
+**[在线听歌与创作手记 · Listen and read the liner notes](https://linma922-ganla.github.io/EIM-1-A-Sonnet-for-Our-Daughter/)**
+
 ![Album artwork · 专辑封面](cover.jpg)
 
 **21:55 · Stereo · Psychedelic / Progressive Rock**
